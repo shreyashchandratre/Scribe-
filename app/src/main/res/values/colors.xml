@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material Design 3 Color Palette -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Custom Palette - User Requested -->
+    <color name="palette_dark">#FFA8BBA3</color>
+    <color name="palette_light">#FFF7F4EA</color>
+    <color name="palette_tan">#FFEBD9D1</color>
+    <color name="palette_accent">#FFB87C4C</color>
+
+    <!-- Map palette to Material roles -->
+    <color name="primary">#FFB87C4C</color>
+    <color name="on_primary">#FFFFFFFF</color>
+    <color name="primary_container">#FFEBD9D1</color>
+    <color name="on_primary_container">#FF2E160A</color>
+
+    <color name="secondary">#FFA8BBA3</color>
+    <color name="on_secondary">#FF0E1A10</color>
+    <color name="secondary_container">#FFF0F5EF</color>
+    <color name="on_secondary_container">#FF203123</color>
+
+    <color name="tertiary">#FF8B684B</color>
+    <color name="on_tertiary">#FFFFFFFF</color>
+    <color name="tertiary_container">#FFF7F4EA</color>
+    <color name="on_tertiary_container">#FF2B1F16</color>
+
+    <color name="surface">#FFF7F4EA</color>
+    <color name="surface_variant">#FFEFE8E2</color>
+    <color name="on_surface">#FF1F1B16</color>
+    <color name="on_surface_variant">#FF5C534C</color>
+
+    <color name="background">#FFF7F4EA</color>
+    <color name="on_background">#FF1F1B16</color>
+
+    <color name="outline">#FF8E837B</color>
+    <color name="outline_variant">#FFD6CCC5</color>
+
+    <!-- Custom App Colors -->
+    <color name="card_background">#FFF8F9FA</color>
+    <color name="card_shadow">#1A000000</color>
+    <color name="accent_green">#FF4CAF50</color>
+    <color name="accent_blue">#FF2196F3</color>
+    <color name="accent_orange">#FFFF9800</color>
+    <color name="text_primary">#FF212121</color>
+    <color name="text_secondary">#FF757575</color>
+    <color name="divider">#FFE0E0E0</color>
+
+    <!-- Error Colors -->
+    <color name="error">#FFB3261E</color>
+    <color name="on_error">#FFFFFFFF</color>
+    <color name="error_container">#FFF9DEDC</color>
+    <color name="on_error_container">#FF410E0B</color>
+</resources>
